@@ -1,0 +1,31 @@
+@font-face {
+  font-family: Lora;
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+  src: url(../fonts/lora-400-normal.woff) format('woff');
+}
+
+@font-face {
+  font-family: Lora;
+  font-weight: 400 700;
+  font-style: italic;
+  font-display: swap;
+  src: url(../fonts/lora-400-italic.woff) format('woff');
+}
+
+@font-face {
+  font-family: Poppins;
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+  src: url(../fonts/poppins-300-normal.woff) format('woff');
+}
+
+@font-face {
+  font-family: Poppins;
+  font-weight: 500 700;
+  font-style: normal;
+  font-display: swap;
+  src: url(../fonts/poppins-500-normal.woff) format('woff');
+}
